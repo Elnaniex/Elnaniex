@@ -73,7 +73,7 @@
 | :--- | :--- | :--- |
 | **[BOBER HOSTING](https://boberhosting.com)** | Web hosting infrastructure, VPS, and optimized game servers. | `Proxmox`, `Wordpress`, `Docker` |
 | **[Pekalplan](https://github.com/Elnaniex/Pekalplan)** | Web platform for route planning and training progress tracking. | `HTML5`, `CSS3`, `JavaScript` |
-| **[Infrastructure & Systems](https://teamnax.boberhosting.com)** | A web fore a organization tournamens and events, fore the people who want to improve his level in gaming and win awards . | `Linux`, `Proxmox`, `Docker` |
+| **[TEAMNAX](https://teamnax.boberhosting.com)** | A web fore a organization tournamens and events, fore the people who want to improve his level in gaming and win awards . | `Linux`, `Wordpress`, |
 
 ---
 
