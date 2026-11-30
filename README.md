@@ -22,8 +22,8 @@
 
 ### Contact Me
 <a href="https://www.linkedin.com/in/"><img alt="LinkedIn" src="https"></a>
-<a href="https://www.youtube.com/@Elnaniex"><img alt="Youtube" src="https://img.shields.io/badge/Youtube-Mauro%20Dev-blue?style=flat-square&logo=youtube"></a>  
-<a href="danielmedinaazorin.06@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-Maurovera069@gmail.com-blue?style=flat-square&logo=gmail"></a>  
+<a href="https://www.youtube.com/@Elnaniex"><img alt="Youtube" src="https://img.shields.io/badge/Youtube-Elnaniex-blue?style=flat-square&logo=youtube"></a>  
+<a href="danielmedinaazorin.06@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-danielmedinaazorin.06@gmail.com-blue?style=flat-square&logo=gmail"></a>  
 
 ![GitHub Activity](https://github-readme-stats.vercel.app/api?username=Nanionymus&show_icons=true)
 
