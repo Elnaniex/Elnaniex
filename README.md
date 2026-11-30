@@ -1,17 +1,18 @@
 <div align="center">
-<h1>Hello! I'm Daniel Medina Azorin / Elnaniex 
-  <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> 🚀</h1>
-<h2>Technician in Microcomputer Systems and Networks and Content Creator </h2>
+  <h1>Hello! I'm Daniel Medina Azorin / Elnaniex 
+    <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> 🚀</h1>
+  <h2>Technician in Microcomputer Systems and Networks and Content Creator</h2>
+</div>
 
 ---
 
-### 🧑‍💻 Sobre mí
+  <h2>🤖Sobre mí</h3>
 
-- 🔭 Actualmente estoy trabajando principalmente en **[https://boberhosting.com y otros proyectos]**
-- 💡 Estoy profundizando en **[IA, Full Stack, Cloud o Ciberseguridad]**
-- 🎓 Formación: **[FP Intermediate level in Technician in Microcomputer Systems and Networks qualification ]**
-- 📫 Contacto: **[tu-email@ejemplo.com](danielmedinaazorin.06@gmail.com)**
 
+- 🔭 Actualmente estoy trabajando principalmente en **[boberhosting.com](https://boberhosting.com)** y otros proyectos
+- 💡 Estoy profundizando en **IA, Full Stack, Cloud y Ciberseguridad**
+- 🎓 Formación: **FP Intermediate level in Technician in Microcomputer Systems and Networks qualification**
+- 📫 Contacto: **[danielmedinaazorin.06@gmail.com](mailto:danielmedinaazorin.06@gmail.com)**
 ---
 
 ### 🛠️ Stack Tecnológico
