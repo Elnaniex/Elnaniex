@@ -1,16 +1,15 @@
-# ¡Hola! Soy [Tu Nombre] 👋
-
-**Estudiante de Informática / Desarrollador de Software** apasionado por crear código limpio, resolver problemas complejos y aprender cómo funcionan los sistemas por dentro.
+<h1>Hello! I'm Daniel Medina Azorin / Nanionymus 
+  <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> 🚀</h1>
+<h2>Technician in Microcomputer Systems and Networks and Content Creator </h2>
 
 ---
 
 ### 🧑‍💻 Sobre mí
 
-- 🔭 Actualmente estoy trabajando en **[Nombre de tu proyecto principal o TFG]**
-- 🌱 Estoy profundizando en **[Ej: Arquitectura de Software, Docker, Cloud o Ciberseguridad]**
-- 💡 Me interesa el desarrollo **Backend**, los **sistemas distribuidos** y la **automatización**
-- 🎓 Formación: **[Grado en Ingeniería Informática / DAM / DAW / Autodidacta]**
-- 📫 Contacto: **[tu-email@ejemplo.com](mailto:tu-email@ejemplo.com)** | **[LinkedIn](https://linkedin.com)** | **[Portafolio Web](https://tuweb.com)**
+- 🔭 Actualmente estoy trabajando principalmente en **[https://boberhosting.com y otros proyectos]**
+- 💡 Estoy profundizando en **[IA, Full Stack, Cloud o Ciberseguridad]**
+- 🎓 Formación: **[FP Intermediate level in Technician in Microcomputer Systems and Networks qualification ]**
+- 📫 Contacto: **[tu-email@ejemplo.com](danielmedinaazorin.06@gmail.com)**
 
 ---
 
@@ -39,7 +38,7 @@
 
 | Proyecto | Descripción | Tecnologías |
 | :--- | :--- | :--- |
-| **[Nombre Proyecto 1](https://github.com)** | API RESTful con autenticación JWT y gestión de usuarios. | `Python`, `FastAPI`, `PostgreSQL` |
+| **[BOBER HOSTING](boberhosting.com)** | . | `Python`, `FastAPI`, `PostgreSQL` |
 | **[Nombre Proyecto 2](https://github.com)** | Aplicación web interactiva para gestión de tareas en tiempo real. | `React`, `Node.js`, `Docker` |
 | **[Nombre Proyecto 3](https://github.com)** | Algoritmo de optimización / Herramienta de línea de comandos. | `C++`, `Linux` |
 
@@ -47,5 +46,5 @@
 
 ### 📊 Actividad en GitHub
 
-![Estadísticas de GitHub](https://vercel.app)
-![Lenguajes más usados](https://vercel.app)
+![GitHub Activity](https://github-readme-stats.vercel.app/api?username=Nanionymus&show_icons=true)
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Nanionymus&label=Profile%20views&color=0e75b6&style=flat" alt="Views of profile Nanionymus" /> </p>
