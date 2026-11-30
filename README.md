@@ -1,30 +1,51 @@
-<h1>Hello! I'm Daniel Medina Azorin / Nanionymus <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> 🚀</h1>
-<h2>Technician in Microcomputer Systems and Networks and Content Creator </h2>
+# ¡Hola! Soy [Tu Nombre] 👋
 
-### About Me
-- I am 20 years old and I am from Murcia/Spain.
-- I am a Technician in Microcomputer Systems and Networks
-- I am a self-taught and highly creative individual who seeks to learn and improve every day.
-- Actually i work every day for boost my habilities in cybersecurity and full-stack developer 
+**Estudiante de Informática / Desarrollador de Software** apasionado por crear código limpio, resolver problemas complejos y aprender cómo funcionan los sistemas por dentro.
 
+---
 
+### 🧑‍💻 Sobre mí
 
+- 🔭 Actualmente estoy trabajando en **[Nombre de tu proyecto principal o TFG]**
+- 🌱 Estoy profundizando en **[Ej: Arquitectura de Software, Docker, Cloud o Ciberseguridad]**
+- 💡 Me interesa el desarrollo **Backend**, los **sistemas distribuidos** y la **automatización**
+- 🎓 Formación: **[Grado en Ingeniería Informática / DAM / DAW / Autodidacta]**
+- 📫 Contacto: **[tu-email@ejemplo.com](mailto:tu-email@ejemplo.com)** | **[LinkedIn](https://linkedin.com)** | **[Portafolio Web](https://tuweb.com)**
 
-### Technologies
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![Typescript](https://img.shields.io/badge/-Typescript-333333?style=flat&logo=typescript)
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-  <br/>
-  ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-  ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
+---
 
-### Contact Me
-<a href="https://www.linkedin.com/in/"><img alt="LinkedIn" src="https"></a>
-<a href="https://www.youtube.com/@Elnaniex"><img alt="Youtube" src="https://img.shields.io/badge/Youtube-Elnaniex-blue?style=flat-square&logo=youtube"></a>  
-<a href="danielmedinaazorin.06@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-danielmedinaazorin.06@gmail.com-blue?style=flat-square&logo=gmail"></a>  
+### 🛠️ Stack Tecnológico
 
-![GitHub Activity](https://github-readme-stats.vercel.app/api?username=Nanionymus&show_icons=true)
+**Lenguajes**
+![Python](https://shields.io)
+![Java](https://shields.io)
+![C++](https://shields.io)
+![JavaScript](https://shields.io)
+![SQL](https://shields.io)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Nanionymus&label=Profile%20views&color=0e75b6&style=flat" alt="mauro069" /> </p>
+**Frameworks y Entornos**
+![Node.js](https://shields.io)
+![React](https://shields.io)
+![Spring](https://shields.io)
+
+**Herramientas, Sistemas y DevOps**
+![Linux](https://shields.io)
+![Git](https://shields.io)
+![Docker](https://shields.io)
+
+---
+
+### 🚀 Proyectos Destacados
+
+| Proyecto | Descripción | Tecnologías |
+| :--- | :--- | :--- |
+| **[Nombre Proyecto 1](https://github.com)** | API RESTful con autenticación JWT y gestión de usuarios. | `Python`, `FastAPI`, `PostgreSQL` |
+| **[Nombre Proyecto 2](https://github.com)** | Aplicación web interactiva para gestión de tareas en tiempo real. | `React`, `Node.js`, `Docker` |
+| **[Nombre Proyecto 3](https://github.com)** | Algoritmo de optimización / Herramienta de línea de comandos. | `C++`, `Linux` |
+
+---
+
+### 📊 Actividad en GitHub
+
+![Estadísticas de GitHub](https://vercel.app)
+![Lenguajes más usados](https://vercel.app)
