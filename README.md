@@ -1,53 +1,65 @@
 <div align="center">
-  <h1>Hello! I'm Daniel Medina Azorin / Elnaniex</h1> 
-    
+  <h1>Hello! I'm Daniel Medina Azorin / Elnaniex</h1>
   <h2>Technician in Microcomputer Systems and Networks and Content Creator</h2>
 </div>
 
 ---
 
-  <h2>🤖Sobre mí</h3>
+<div align="center">
+  <h3>🤖 Sobre mí</h3>
+</div>
 
-
-- 🔭 Actualmente estoy trabajando principalmente en **[boberhosting.com](https://boberhosting.com)** y otros proyectos
-- 💡 Estoy profundizando en **IA, Full Stack, Cloud y Ciberseguridad**
-- 🎓 Formación: **FP Intermediate level in Technician in Microcomputer Systems and Networks qualification**
+- 🔭 Actualmente estoy trabajando principalmente en **[boberhosting.com](https://boberhosting.com)** y otros proyectos de infraestructura y desarrollo web.
+- 💡 Estoy profundizando en **IA, Full Stack, Cloud y Ciberseguridad**.
+- 🎓 Formación: **FP Intermediate level in Technician in Microcomputer Systems and Networks qualification**.
 - 📫 Contacto: **[danielmedinaazorin.06@gmail.com](mailto:danielmedinaazorin.06@gmail.com)**
----
-
-### 🛠️ Stack Tecnológico
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![Typescript](https://img.shields.io/badge/-Typescript-333333?style=flat&logo=typescript)
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-  <br/>
-  ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-  ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
-
-**Frameworks y Entornos**
-![Node.js](https://shields.io)
-![React](https://shields.io)
-![Spring](https://shields.io)
-
-**Herramientas, Sistemas y DevOps**
-![Linux](https://shields.io)
-![Git](https://shields.io)
-![Docker](https://shields.io)
 
 ---
 
-### 🚀 Proyectos Destacados
+<div align="center">
+  <h3>🛠️ Stack Tecnológico</h3>
+</div>
+
+**Lenguajes & Frontend**
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
+![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript)
+![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=html5)
+![CSS3](https://img.shields.io/badge/-CSS3-333333?style=flat&logo=css&logoColor=1572B6)
+![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
+
+**Backend & Bases de Datos**
+
+![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
+![Spring](https://img.shields.io/badge/-Spring-333333?style=flat&logo=spring&logoColor=6DB33F)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
+
+**Herramientas, Sistemas & DevOps**
+
+![Linux](https://img.shields.io/badge/-Linux-333333?style=flat&logo=linux)
+![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
+![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
+
+---
+
+<div align="center">
+  <h3>🚀 Proyectos Destacados</h3>
+</div>
 
 | Proyecto | Descripción | Tecnologías |
 | :--- | :--- | :--- |
-| **[BOBER HOSTING](boberhosting.com)** | . | `Python`, `FastAPI`, `PostgreSQL` |
-| **[Nombre Proyecto 2](https://github.com)** | Aplicación web interactiva para gestión de tareas en tiempo real. | `React`, `Node.js`, `Docker` |
-| **[Nombre Proyecto 3](https://github.com)** | Algoritmo de optimización / Herramienta de línea de comandos. | `C++`, `Linux` |
+| **[BOBER HOSTING](https://boberhosting.com)** | Infraestructura de alojamiento web, VPS y servidores de juegos optimizados. | `Python`, `FastAPI`, `PostgreSQL` |
+| **[Pekalplan](https://github.com/Elnaniex/Pekalplan)** | Plataforma web de planificación, rutas y seguimiento de entrenamiento. | `HTML5`, `CSS3`, `JavaScript` |
+| **[Infraestructura & Sistemas](https://github.com/Elnaniex)** | Scripts de automatización, administración de redes y despliegues en contenedores. | `Linux`, `Docker`, `Git` |
 
 ---
 
-### 📊 Actividad en GitHub
-
-![GitHub Activity](https://github-readme-stats.vercel.app/api?username=Nanionymus&show_icons=true)
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Nanionymus&label=Profile%20views&color=0e75b6&style=flat" alt="Views of profile Nanionymus" /> </p>
+<div align="center">
+  <h3>📊 Actividad en GitHub</h3>
+  <br>
+  <img src="https://streak-stats.demolab.com?user=Elnaniex&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br><br>
+  <img src="https://ghchart.rshah.org/2ea043/Elnaniex" alt="Gráfico de contribuciones de Elnaniex" />
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=Elnaniex&label=Profile%20views&color=0e75b6&style=flat" alt="Views of profile Elnaniex" />
+</div>
