@@ -7,6 +7,9 @@
 - I am a self-taught and highly creative individual who seeks to learn and improve every day.
 - Actually i work every day for boost my habilities in cybersecurity and full-stack developer 
 
+
+
+
 ### Technologies
   ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
   ![Typescript](https://img.shields.io/badge/-Typescript-333333?style=flat&logo=typescript)
@@ -24,4 +27,4 @@
 
 ![GitHub Activity](https://github-readme-stats.vercel.app/api?username=Nanionymus&show_icons=true)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mauro069&label=Profile%20views&color=0e75b6&style=flat" alt="mauro069" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Nanionymus&label=Profile%20views&color=0e75b6&style=flat" alt="mauro069" /> </p>
