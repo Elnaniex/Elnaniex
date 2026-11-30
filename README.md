@@ -2,10 +2,10 @@
 <h2>Frontend Developer 🎨 and Content Creator 📽</h2>
 
 ### About Me
-- I am 23 years old and I am from Funes, Santa Fe, Argentina.
-- I am a MERN and PERN full stack developer.
+- I am 20 years old and I am from Murcia/Spain.
+- I am a Technician in Microcomputer Systems and Networks
 - I am a self-taught and highly creative individual who seeks to learn and improve every day.
-- I enjoy working with the frontend because I want to provide the best visual experience for the users who visit my projects.
+- Actually i work every day for boost my habilities in cybersecurity and full-stack developer 
 
 ### Technologies
   ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
